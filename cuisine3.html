@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Flavors of Pakistan</title>
+    <style>
+        body {
+            background-color: rgb(255, 200, 0);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: rgb(27, 137, 0);
+            background-color: rgba(75, 223, 95, 0.933);
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 70px;
+            font-weight: bold;
+            text-align: center;
+            margin: 10px 0px;
+            padding: 20px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            color: rgb(255, 155, 56);
+            background-color: rgb(244, 0, 37);
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 50px;
+            font-weight: 500;
+            text-align: center;
+            margin: 20px 0px;
+            padding: 15px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.15);
+        }
+
+        nav {
+            text-align: center;
+            margin: 15px 0px;
+            padding: 10px;
+        }
+
+        nav p {
+            background-color: white !important;
+            text-align: center;
+        }
+
+        p {
+            background-color: rgb(255, 255, 116);
+            font-family: monospace;
+            font-size: 25px;
+            margin: 15px 0px;
+            padding: 15px;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        main {
+            margin: 0px auto;
+            padding: 20px;
+            max-width: 900px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            margin: 30px 0px;
+            padding: 25px;
+            box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .media-container {
+            text-align: center;
+            margin: 20px 0px;
+            padding: 10px;
+        }
+
+        table {
+            margin: 20px auto;
+            padding: 5px;
+            border-collapse: collapse;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        th,
+        td {
+            padding: 12px 25px;
+            text-align: left;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Flavors of Pakistan</h1>
+        <h2>A Culinary Journey Through Tradition and Spice</h2>
+    </header>
+
+    <nav>
+        <p>
+            <a href="#about">About</a> |
+            <a href="#dishes">Famous Dishes</a> |
+            <a href="#stats">Popularity</a> |
+            <a href="#listen">Sounds</a>
+        </p>
+    </nav>
+
+    <main>
+        <div id="about" class="card">
+            <p>Pakistani cuisine is famous for its rich flavors, aromatic spices, and deep cultural heritage. Every
+                region offers unique cooking styles, from the mild meat dishes of the north to the fiery curries of the
+                south.</p>
+        </div>
+
+        <div id="dishes" class="card">
+            <h2>The King of Spices: Chicken Biryani</h2>
+            <div class="media-container">
+                <img src="biryani.jpg" alt="Biryani" width="500">
+            </div>
+            <p>Biryani is a beloved layered rice dish. It features long-grain basmati rice, tender meat, and a blend of
+                aromatic spices like saffron and star anise. It is <mark>highly recommended</mark> for any food lover
+                visiting Pakistan.</p>
+
+            <h2><b>Watch: Making Traditional Seekh Kababs</b></h2>
+            <div class="media-container">
+                <iframe width="500" height="315" src="https://youtube.com" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <p>Watch how seasoned minced meat is pressed onto skewers and grilled over open charcoal flames. This
+                technique creates a smoky, juicy texture that pairs perfectly with fresh naan bread.</p>
+
+            <p><b>Essential Pakistani Ingredients</b></p>
+            <ul style="padding-left: 40px; margin: 15px 0px; font-size: 20px;">
+                <li>Basmati Rice</li>
+                <li>Ghee (Clarified Butter)</li>
+                <li>Garam Masala</li>
+                <li>Fresh Ginger and Garlic</li>
+            </ul>
+        </div>
+
+        <div id="stats" class="card">
+            <p><b>Spice Level and Popularity Guide</b></p>
+            <table border="1">
+                <tr>
+                    <th>Dish Name</th>
+                    <th>Region</th>
+                    <th>Spice Rating</th>
+                </tr>
+                <tr>
+                    <td>Nihari</td>
+                    <td>Karachi / Lahore</td>
+                    <td>High</td>
+                </tr>
+                <tr>
+                    <td>Sajji</td>
+                    <td>Balochistan</td>
+                    <td>Mild</td>
+                </tr>
+                <tr>
+                    <td>Chapli Kabab</td>
+                    <td>Peshawar</td>
+                    <td>Medium</td>
+                </tr>
+            </table>
+        </div>
+
+        <div id="listen" class="card">
+            <p><b>Listen to the Sizzle of Street Food</b></p>
+            <div class="media-container">
+                <audio src="food sizzling.mp3" controls></audio>
+            </div>
+            <p>Listen closely to the sound of frying tawa chicken on the busy streets of Lahore. Street food markets
+                stay vibrant and loud until past midnight.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Pakistani Cuisine Blog. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
